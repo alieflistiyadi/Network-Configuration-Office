@@ -1,0 +1,10 @@
+! Switch Core Configuration
+hostname SW-Core
+!
+interface Vlan1
+ ip address 192.168.1.2 255.255.255.0
+ no shutdown
+!
+spanning-tree mode pvst
+!
+end

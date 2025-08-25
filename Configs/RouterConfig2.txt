@@ -1,0 +1,21 @@
+! Router 2 Configuration
+hostname R2
+!
+interface FastEthernet0/0
+ description Link to Router 1
+ ip address 172.16.10.2 255.255.255.0
+ no shutdown
+!
+interface FastEthernet0/1
+ description Link to Wireless Router
+ ip address 192.162.5.10 255.255.255.0
+ no shutdown
+!
+router rip
+ version 2
+ network 172.16.0.0
+ network 192.162.5.0
+!
+ip route 0.0.0.0 0.0.0.0 172.16.10.1
+!
+end
